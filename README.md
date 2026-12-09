@@ -1,28 +1,52 @@
-🚀 Corrida Espacial - Scratch Game
-🎮 Sobre o jogo
-Corrida Espacial é um jogo simples desenvolvido no Scratch onde o jogador controla um foguete tentando desviar de asteroides que caem do espaço.
-O objetivo é movimentar o foguete para a esquerda e para a direita para evitar colidir com os obstáculos. Cada segundo que o jogador sobrevive, 
-a dificuldade aumenta com mais asteroides aparecendo em intervalos aleatórios.
+# 🚀 Corrida Espacial — Jogo no Scratch
 
-🧑‍💻 Como jogar
-Mover para a direita: Pressione a tecla 👉 seta para a direita ou a tecla C
-Mover para a esquerda: Pressione a tecla 👈 seta para a esquerda ou a tecla Z
+Jogo simples desenvolvido no **Scratch**: o jogador controla um foguete e precisa desviar dos asteroides que caem do espaço. Cada segundo de sobrevivência aumenta a dificuldade, com mais asteroides surgindo em intervalos aleatórios.
 
-🛠️ Funcionalidades do Scratch
-Movimentação do foguete: Feita por meio de blocos de controle de posição no eixo X.
-Geração de asteroides: Criados como clones, com posição X aleatória e movimento contínuo no eixo Y.
-Desafio progressivo: Os asteroides aparecem em intervalos de 1 a 3 segundos, criando um desafio imprevisível.
+## 🎮 Como jogar
 
-📸 Imagens do projeto
-Interface inicial:
-![image](https://github.com/user-attachments/assets/a9d66e8d-bfe0-46ca-92fb-d6ec671c8224)
+| Ação | Teclas |
+|---|---|
+| Mover para a direita | Seta para a direita ou **C** |
+| Mover para a esquerda | Seta para a esquerda ou **Z** |
 
-Código do foguete:
-![image](https://github.com/user-attachments/assets/87ee5f25-afc2-4996-94c8-9b07764ebf42)
+## 🛠️ Como funciona (por dentro)
 
+- **Movimentação do foguete:** blocos de controle de posição no eixo X.
+- **Geração de asteroides:** clones com posição X aleatória e movimento contínuo no eixo Y.
+- **Desafio progressivo:** os asteroides aparecem em intervalos de 1 a 3 segundos.
 
-Código dos asteroides:
-![image](https://github.com/user-attachments/assets/88b82566-192d-4b72-8e5c-ac768f145912)
+## 📸 Imagens do projeto
 
-✅ Feito com:
-Scratch (https://scratch.mit.edu/)
+**Interface inicial:**
+
+![Interface inicial](https://github.com/user-attachments/assets/a9d66e8d-bfe0-46ca-92fb-d6ec671c8224)
+
+**Código do foguete:**
+
+![Código do foguete](https://github.com/user-attachments/assets/87ee5f25-afc2-4996-94c8-9b07764ebf42)
+
+**Código dos asteroides:**
+
+![Código dos asteroides](https://github.com/user-attachments/assets/88b82566-192d-4b72-8e5c-ac768f145912)
+
+## ▶️ Como abrir o jogo
+
+1. Baixe o arquivo `Corrida Espacial.sb3` deste repositório.
+2. Acesse [scratch.mit.edu](https://scratch.mit.edu/) e abra o arquivo no editor (Arquivo → Carregar do computador), ou importe-o no editor offline do Scratch.
+3. Clique na bandeira verde para jogar.
+
+## ✅ Feito com
+
+- [Scratch](https://scratch.mit.edu/)
+
+## Estrutura
+
+```
+Projeto-Scratch-jogo-Corrida-Espacial/
+├── README.md
+└── Corrida Espacial.sb3
+```
+
+## Autor
+
+**Davidson Oliveira** — [davidev.tec.br](https://davidev.tec.br/) · [LinkedIn](https://www.linkedin.com/in/davidson-desenvolvedor)
